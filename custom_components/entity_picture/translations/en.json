@@ -1,0 +1,52 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Entity Picture",
+        "description": "Give your entities a picture without YAML. Once this is set up, use “Add picture” on the integration page."
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "Already set up: use “Add picture” on the integration page."
+    }
+  },
+  "config_subentries": {
+    "picture": {
+      "entry_type": "Picture",
+      "initiate_flow": {
+        "user": "Add picture",
+        "reconfigure": "Change picture"
+      },
+      "step": {
+        "user": {
+          "title": "Add picture",
+          "description": "The picture replaces the current one, if the entity has one. Delete it from the list to get the original back.",
+          "data": {
+            "entity_id": "Entity",
+            "file": "Picture"
+          },
+          "data_description": {
+            "file": "PNG, JPEG, GIF or WebP, up to 5 MB."
+          }
+        },
+        "reconfigure": {
+          "title": "Change picture",
+          "description": "New picture for {entity}.",
+          "data": {
+            "file": "New picture"
+          },
+          "data_description": {
+            "file": "PNG, JPEG, GIF or WebP, up to 5 MB."
+          }
+        }
+      },
+      "error": {
+        "already_has_picture": "This entity already has a picture: change it from the list.",
+        "not_supported": "This entity cannot be given a picture: it is disabled, not loaded, or is only a state without a real entity behind it.",
+        "too_large": "This file is larger than 5 MB.",
+        "not_an_image": "This file is not a PNG, JPEG, GIF or WebP picture.",
+        "upload_failed": "The upload failed. Please pick the file again."
+      }
+    }
+  }
+}

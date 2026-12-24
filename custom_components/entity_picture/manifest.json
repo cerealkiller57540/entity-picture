@@ -1,0 +1,14 @@
+{
+  "domain": "entity_picture",
+  "name": "Entity Picture",
+  "codeowners": ["@cerealkiller57540"],
+  "config_flow": true,
+  "dependencies": ["file_upload", "http"],
+  "documentation": "https://github.com/cerealkiller57540/entity-picture",
+  "integration_type": "service",
+  "iot_class": "calculated",
+  "issue_tracker": "https://github.com/cerealkiller57540/entity-picture/issues",
+  "requirements": [],
+  "single_config_entry": true,
+  "version": "0.1.1"
+}

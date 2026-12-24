@@ -1,0 +1,52 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Entity Picture",
+        "description": "Donne une image à tes entités, sans YAML. Une fois l'intégration ajoutée, utilise « Ajouter une image » sur sa page."
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "Déjà installée : utilise « Ajouter une image » sur la page de l'intégration."
+    }
+  },
+  "config_subentries": {
+    "picture": {
+      "entry_type": "Image",
+      "initiate_flow": {
+        "user": "Ajouter une image",
+        "reconfigure": "Changer l'image"
+      },
+      "step": {
+        "user": {
+          "title": "Ajouter une image",
+          "description": "L'image remplace celle de l'entité, si elle en a une. Supprime-la de la liste pour retrouver l'originale.",
+          "data": {
+            "entity_id": "Entité",
+            "file": "Image"
+          },
+          "data_description": {
+            "file": "PNG, JPEG, GIF ou WebP, 5 Mo maximum."
+          }
+        },
+        "reconfigure": {
+          "title": "Changer l'image",
+          "description": "Nouvelle image pour {entity}.",
+          "data": {
+            "file": "Nouvelle image"
+          },
+          "data_description": {
+            "file": "PNG, JPEG, GIF ou WebP, 5 Mo maximum."
+          }
+        }
+      },
+      "error": {
+        "already_has_picture": "Cette entité a déjà une image : change-la depuis la liste.",
+        "not_supported": "Impossible de donner une image à cette entité : elle est désactivée, pas chargée, ou c'est un simple état sans vraie entité derrière.",
+        "too_large": "Ce fichier dépasse 5 Mo.",
+        "not_an_image": "Ce fichier n'est pas une image PNG, JPEG, GIF ou WebP.",
+        "upload_failed": "L'envoi a échoué. Choisis à nouveau le fichier."
+      }
+    }
+  }
+}

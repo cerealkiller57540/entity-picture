@@ -1,0 +1,13 @@
+homeassistant:
+  name: Test
+  customize:
+    light.kitchen_lights:
+      entity_picture: /local/yaml.png
+frontend:
+config:
+history:
+http:
+  server_port: 8199
+demo:
+logger:
+  default: warning
