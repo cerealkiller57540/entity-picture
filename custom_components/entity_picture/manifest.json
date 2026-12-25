@@ -1,6 +1,7 @@
 {
   "domain": "entity_picture",
   "name": "Entity Picture",
+  "categories": ["helpers"],
   "codeowners": ["@cerealkiller57540"],
   "config_flow": true,
   "dependencies": ["file_upload", "http"],
